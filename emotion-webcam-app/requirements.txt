@@ -1,0 +1,5 @@
+flask
+tensorflow
+opencv-python<5
+numpy
+pillow
